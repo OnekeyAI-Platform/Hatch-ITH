@@ -1,0 +1,15 @@
+radio_dir: 
+label_file: 
+clinic_file: 
+intra_mask_id: 1
+task_column: label
+dataset_column: group
+pvalue: 0.05
+with_fd: True
+with_toplogy: True
+with_hessian: True
+extractor_settings: 
+use_smote: False
+mrmr_sel_feature_num: 30
+ml_models: [GradientBoost]
+subsets: [train, val, test]
